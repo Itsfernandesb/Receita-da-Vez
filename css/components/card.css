@@ -1,0 +1,33 @@
+.cartao {
+    background-color: var(--cor-card);
+    padding: 18px;
+    border-radius: var(--raio);
+
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.cartao__titulo {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.cartao__resumo {
+    font-size: 15px;
+    color: var(--cor-texto);
+    flex-grow: 1;
+    line-height: 1.6;
+}
+
+.card--destaque {
+    padding: 28px;
+}
+
+.card--destaque .cartao__titulo {
+    font-size: 30px;
+}
+
+.card--destaque .cartao__resumo {
+    font-size: 17px;
+}

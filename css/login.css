@@ -1,0 +1,74 @@
+.cabecalho-login {
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.cabecalho-login .logo img {
+    max-height: 70px;
+    width: auto;
+    object-fit: contain;
+}
+
+
+.principal-form {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0;
+}
+
+.form {
+    background-color: var(--cor-card);
+    padding: 32px;
+    width: 100%;
+    max-width: 440px;
+    border-radius: var(--raio);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form label {
+    font-size: 14px;
+    color: var(--cor-texto);
+    margin: 14px 0 4px;
+    display: block;
+}
+
+.form input {
+    width: 100%;
+    font-family: var(--fonte-corpo);
+    font-size: 15px;
+    color: var(--cor-texto);
+    padding: 10px;
+    border: 1px solid var(--cor-suave);
+    border-radius: var(--raio);
+}
+
+.form h1 {
+    text-align: center;
+    color: var(--cor-destaque);
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: var(--cor-texto);
+    font-size: 14px;
+    margin: 8px 0 24px;
+}
+
+.rodape-form {
+    text-align: center;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.form .btn {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.form input:focus{
+    outline: none;
+    border-color: var(--cor-destaque);
+}
+

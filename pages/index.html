@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas da Vez</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../js/components/site-header.js" defer></script>
+    <script src="../js/components/card.js" defer></script>
+    <script src="../js/components/site-footer.js" defer></script>
+
+</head>
+
+<body>
+    <site-header></site-header>
+
+    <div class="conteudo">
+        <main class="principal">
+            <article class="cartao card--destaque">
+
+                <h1 class="cartao__titulo">
+                    Receitas saudáveis para toda semana.
+                </h1>
+                <p class="cartao__resumo">
+                    Monte sua marmita de forma saudável usando itens que tem na geladeira, sem dor de cabeça!
+                </p>
+            </article>
+
+            <section class="grade-receitas">
+
+                <receita-card 
+                categoria="Fitness" 
+                titulo="Frango Grelhado com Arroz Integral"
+                resumo="Uma combinação clássica e rica em proteínas, acompanhada de arroz integral e brócolis. Ideal para quem busca uma refeição equilibrada e nutritiva.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Low Carb" 
+                titulo="Carne Moída com Abobrinha Refogada"
+                resumo="Receita prática com carne moída temperada e abobrinha refogada. Poucos ingredientes, muito sabor e excelente fonte de proteínas.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Vegetariana" 
+                titulo="Lentilhas com Legumes Assados"
+                resumo="Lentilhas cozidas acompanhadas de cenoura, abobrinha e cebola assadas. Rica em fibras, proteínas vegetais e vitaminas.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Proteica" 
+                titulo="Frango Desfiado com Purê de Aipim"
+                resumo="Frango desfiado temperado com ervas, acompanhado de purê de aipim e vagem refogada. Uma marmita rica em proteínas, nutritiva e ideal para congelar e aquecer sem perder o sabor.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Clássica" 
+                titulo="Strogonoff de Frango com Arroz"
+                resumo="Frango em cubos ao molho cremoso, acompanhado de arroz branco e batata palha. Uma receita prática e muito querida pelos brasileiros.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Saudável" 
+                titulo="Salmão Assado com Legumes"
+                resumo="Filé de salmão assado servido com cenoura, brócolis e batata-doce. Uma refeição leve, rica em proteínas e ômega-3.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Caseira" 
+                titulo="Carne de Panela com Batatas"
+                resumo="Carne bovina cozida lentamente com batatas e temperos naturais, perfeita para um almoço cheio de sabor e conforto.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Fitness" 
+                titulo="Omelete de Legumes com Salada"
+                resumo="Ovos preparados com tomate, cebola e espinafre, acompanhados de uma salada fresca. Simples, nutritivo e rico em proteínas.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Vegetariana" 
+                titulo="Escondidinho de Mandioca com Legumes"
+                resumo="Purê de mandioca cremoso recheado com legumes refogados e gratinado no forno. Uma opção saborosa sem carne.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Massas" 
+                titulo="Macarrão Integral ao Molho de Frango"
+                resumo="Macarrão integral envolvido em molho de tomate caseiro com frango desfiado e ervas frescas.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Proteica" 
+                titulo="Almôndegas ao Molho com Arroz"
+                resumo="Almôndegas caseiras ao molho de tomate acompanhadas de arroz branco e legumes refogados. Ideal para congelar.">
+                </receita-card>
+
+                <receita-card 
+                categoria="Low Carb" 
+                titulo="Frango ao Curry com Couve-flor"
+                resumo="Cubos de frango preparados ao molho curry, acompanhados de couve-flor e legumes salteados. Leve, aromático e nutritivo.">
+                </receita-card>
+
+            </section>
+        </main>
+
+        <aside class="menu-lateral">
+            <div class="caixa">
+                <h3>Receitas mais curtidas</h3>
+                <ol>
+                    <li>A marmita de frango que fica suculenta mesmo após congelada</li>
+                    <li>O segredo para uma carne moída macia e cheia de sabor</li>
+                    <li>5 ingredientes e uma marmita saudável pronta em 30 minutos</li>
+                    <li>A combinação perfeita de frango, aipim e legumes para a semana</li>
+                </ol>
+            </div>
+        </aside>
+    </div>
+
+    <site-footer></site-footer>
+</body>
+
+</html>

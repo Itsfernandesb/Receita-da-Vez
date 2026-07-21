@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Receitas da Vez</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <script src="../components/site-header.js" defer></script>
+    <script src="../components/site-footer.js" defer></script>
+    <script type="module" src="../js/login.js"></script>
+</head>
+<header class="cabecalho-login">
+    <a class="logo" href="index.html">
+        <img src="../assets/images/logo.png" alt="Logo Receita da Vez">
+    </a>
+</header>
+<body>
+    <site-header></site-header>
+    <main class="principal-form">
+        <form id="form-login" class="form">
+            <h1>Bem-vindo de volta!</h1>
+
+            <p class="subtitulo">
+                Entre para acessar suas receitas favoritas.
+            </p>
+
+            <label for="email">E-mail</label>
+            <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+
+            <label for="senha">Senha</label>
+            <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required>
+
+            <p id="aviso"></p>
+
+            <button type="submit" class="btn btn--primary">Entrar</button>
+
+            <p class="rodape-form">Ainda não possui uma conta?
+                <a href="../pages/cadastro.html">Cadastre-se</a>
+            </p>
+        </form>
+    </main>
+    <site-footer></site-footer>
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+.auth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.box-cadastro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.logo-cadastro {
+    width: 140px;
+    margin-bottom: 24px;
+}
+
+.formulario h1 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-destaque);
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.formulario {
+    background-color: var(--cor-card);
+    border-radius: var(--raio);
+    padding: 32px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 8px 24px rgba(45, 36, 51, .06);
+}
+
+.formulario label {
+    display: block;
+    font-family:  var(--fonte-corpo);
+    font-size: 13px;
+    color: var(--cor-texto);
+    margin: 6px 0;
+    margin-bottom: 6px;
+}
+
+.formulario input {
+    width: 100%;
+    font-family: var(--fonte-corpo) ;
+    font-size: 15px;
+    padding: 10px;
+    border: 1px solid var(--cor-suave);
+    border-radius: var(--raio);
+    margin-bottom: 14px;
+}
+
+.formulario input:focus{
+    outline: none;
+    border-color: var(--cor-destaque);
+    box-shadow: 0 0 0 3px rgba(154,81,190,.15);
+}
+
+.linha {
+    display: flex;
+    gap: 12px;
+}
+
+.campo-largo {
+    flex: 1;
+}
+
+.campo-curto {
+    width: 90px;
+}
+
+.formulario .btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: var(--raio);
+}
+
+.rodape-form {
+    text-align: center;
+    font-family: var(--fonte-corpo);
+    font-size: 14px;
+    margin-top: 16px;
+}

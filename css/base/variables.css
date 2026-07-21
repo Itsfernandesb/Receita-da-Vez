@@ -1,0 +1,13 @@
+:root {
+    --cor-destaque: #9a51be;
+    --cor-texto: #2d2433;
+    --cor-texto-suave: #76657f;
+    --cor-suave: #d8c1e3;
+    --cor-fundo: #f1eaf5;
+    --cor-card: #ffffff;
+
+    --fonte-titulo: 'Playfair Display', serif;
+    --fonte-corpo: 'Inter', sans-serif;
+
+    --raio: 16px
+}

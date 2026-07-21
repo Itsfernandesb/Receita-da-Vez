@@ -1,0 +1,119 @@
+.cabecalho { grid-area: cabecalho; }
+.principal { grid-area: principal; }
+.menu-lateral { grid-area: menu-lateral; }
+.rodape { grid-area: rodape; }
+
+.cabecalho {
+    border-bottom: 2px solid var(--cor-suave);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 16px;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.navegação {
+
+    display: flex;
+    gap: 21px;
+}
+
+.navegacao a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+.navegacao a:hover {
+    color: var(--cor-destaque);
+}
+
+.destaque {
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.destaque h1 {
+    font-size: 40px;
+    margin: 10px;
+}
+
+.resumo {
+    color: var(--cor-texto-suave);
+    font-size: 20px;
+}
+
+.categoria {
+    display: inline-block;
+    background-color: var(--cor-destaque);
+    color: var(--cor-suave);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 3px;
+}
+
+.meta {
+    display: flex;
+    gap: 16px;
+    margin-top: 12px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 12px;
+    color: var(--cor-suave);
+}
+
+/*Barra Lateral*/
+
+.menu-lateral {
+    background-color: var(--cor-suave);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.menu-lateral h3 {
+    border-bottom: 1px solid var(--cor-destaque);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.menu-lateral ol {
+    padding-left: 20px;
+}
+
+.menu-lateral li {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.rodape {
+    background-color: var(--cor-texto);
+    color: var(--cor-suave);
+    text-align: center;
+    padding: 18px;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "cabecalho"
+        "principal"
+        "menu-lateral"
+        "rodape"
+    }
+    
+    .cabecalho {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
