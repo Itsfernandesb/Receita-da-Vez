@@ -1,8 +1,8 @@
-# 📰 Receitas da Vez
+# Receitas da Vez
 
 Projeto de uma aplicação web de receitas sendo desenvolvido com foco na construção de uma interface moderna, responsiva e organizada para o usuário explorar pratos e opções culinárias.
 
-## 🚀 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - HTML5
 - CSS3
@@ -12,7 +12,7 @@ Projeto de uma aplicação web de receitas sendo desenvolvido com foco na constr
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - Exibição de receitas em cards
 - Organização dos pratos por categorias
@@ -23,6 +23,6 @@ Projeto de uma aplicação web de receitas sendo desenvolvido com foco na constr
 
 ---
 
-## 🚀 Projeto online
+## Projeto online
 
 🔗 [Acesse o Receitas da Vez](https://receita-da-vez.vercel.app/)
