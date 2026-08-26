@@ -2,7 +2,7 @@ class SiteHeader extends HTMLElement {
     connectedCallback() {
         this.innerHTML = `
     <header class="cabecalho">
-        <a class="logo" href="../pages/index.html">
+        <a class="logo" href="./index.html">
             <img src="../assets/images/logo.png" alt="Logo Marmita da Vez">
         </a>
 

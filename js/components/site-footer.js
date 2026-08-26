@@ -10,7 +10,7 @@ class SiteFooter extends HTMLElement {
 
             <div class="coluna">
                 <h4>Navegação</h4>
-                <a href="../index.html">Início</a>
+                <a href="./index.html">Início</a>
                 <a href="#">Receitas</a>
                 <a href="cadastro.html">Cadastro</a>
                 <a href="login.html">Login</a>
